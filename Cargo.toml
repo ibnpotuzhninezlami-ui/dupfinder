@@ -1,8 +1,13 @@
 [package]
 name = "dupfinder"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 
 [dependencies]
 walkdir = "2.5"
 blake3 = "1.5"
+clap = { version = "4.5", features = ["derive"] }
+
+# Latest working versions
+epub = "2.1"
+mobi = "0.6"  # This one changed the API completely
